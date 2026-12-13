@@ -8,13 +8,13 @@ I'm a product leader, founder, and builder. Check out my website at [Vibe Coding
 - [AI Hedge Fund Analyst](https://market-analyst.vibecodingdad.com/) researches AI/tech stocks, earnings, macro trends, and builds a conviction list that is consistently refreshed with latest data.
 - [Age of Titans](https://age-of-titans.vibecodingdad.com/). Age of Empires meets Attack on Titan. Build your empire beyond the walls, send scouts into battle, and hold the gates against waves of Titans.
 - [RoboLab: 3D Robotics Workshop](https://github.com/willcheung/3d-robotics-hack) is an open-source robotics workshop for teens. Write real Python or Java to control a 3D rescue searchlight and learn how motors, servos, and sensors work. [Play RoboLab](https://robolab.vibecodingdad.com/).
-- [n8ntocode](https://github.com/willcheung/n8ntocode) turns n8n workflow exports into editable Python projects, with visualization, syntax checks, and context for AI coding agents. [Try it](https://www.n8ntocode.com/).
 - [Super Spectacular Skills](https://github.com/willcheung/super-spectacular-skills) is a collection of open-source skills for AI agents: writing, video editing, retirement planning, and research that carries across sessions.
 
 ## Retired projects
 
 - [CalAutobot](https://github.com/willcheung/CalAutobot) coordinated meetings inside an email thread, checked calendars, and booked the result. [Why I retired it](https://blog.vibecodingdad.com/p/what-meta-muse-means-for-builders).
 - [Pictures to Google Calendar](https://github.com/willcheung/chrome-extension-event-extractor) turned selected text and screenshots into Google Calendar events through CalAutobot.
+- [n8ntocode](https://github.com/willcheung/n8ntocode) turned n8n workflow exports into editable Python projects, with visualization, syntax checks, and context for AI coding agents.
 
 ## What I'm exploring
 
